@@ -1,0 +1,129 @@
+:root {
+    --ink: #1c2535;
+    --muted: #748094;
+    --line: #e8ebf0;
+    --accent: #5548e8;
+    --sidebar: #192237;
+    --canvas: #f6f7fb;
+}
+
+body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.app-shell { display: flex; min-height: 100vh; }
+.sidebar {
+    width: 250px;
+    flex: 0 0 250px;
+    padding: 27px 18px;
+    background: var(--sidebar);
+    color: #fff;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 0 0 43px 5px;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 750;
+    letter-spacing: -.5px;
+    text-decoration: none;
+}
+.brand-mark {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border-radius: 11px;
+    background: #665cf2;
+    font-family: Georgia, serif;
+    font-size: 22px;
+}
+.sidebar-label { padding: 0 11px 12px; color: #8390a7; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+.sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 4px 0;
+    padding: 11px 12px;
+    border-radius: 8px;
+    color: #b6bfd0;
+    font-size: 14px;
+}
+.sidebar .nav-link:hover, .sidebar .nav-link.active { background: #2b3650; color: #fff; }
+.nav-icon { width: 18px; color: #9da8bd; text-align: center; font-size: 18px; }
+.sidebar-note { margin: 40px 8px 0; padding-top: 17px; border-top: 1px solid #354057; color: #8995aa; font-size: 12px; line-height: 1.6; }
+.main-content { display: flex; min-width: 0; flex: 1; flex-direction: column; }
+.topbar {
+    display: flex;
+    min-height: 70px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 38px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+}
+.topbar-caption { color: #8993a4; font-size: 10px; font-weight: 700; letter-spacing: 1.1px; }
+.topbar-user { display: flex; align-items: center; gap: 9px; color: #596477; font-size: 13px; }
+.user-dot { width: 9px; height: 9px; border-radius: 50%; background: #49bd93; }
+.page-content { width: 100%; max-width: 1440px; flex: 1; margin: 0 auto; padding: 35px 38px 48px; }
+.page-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+.eyebrow { margin-bottom: 7px; color: #929bad; font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+h1 { margin: 0; font-size: 27px; font-weight: 720; letter-spacing: -.7px; }
+.btn-primary { border-color: var(--accent); background: var(--accent); }
+.btn-primary:hover { border-color: #4337d1; background: #4337d1; }
+.card-panel { border: 1px solid var(--line); border-radius: 12px; background: #fff; box-shadow: 0 4px 18px rgb(29 42 70 / 3%); }
+.card-panel-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 19px 22px; border-bottom: 1px solid var(--line); }
+.card-panel-header h2 { margin: 0; font-size: 15px; font-weight: 700; }
+.card-panel-body { padding: 22px; }
+.table { margin: 0; vertical-align: middle; }
+.table thead th { padding: 12px 15px; border-bottom-color: var(--line); background: #fafbfe; color: #808a9c; font-size: 10px; font-weight: 700; letter-spacing: .55px; text-transform: uppercase; white-space: nowrap; }
+.table tbody td { padding: 13px 15px; border-bottom-color: #f0f1f5; color: #4a5568; font-size: 13px; }
+.table tbody tr:last-child td { border-bottom: 0; }
+.table-title { color: var(--ink) !important; font-weight: 650; }
+.badge-soft { padding: 6px 9px; border-radius: 6px; background: #f0efff; color: #594de0; font-size: 11px; font-weight: 650; }
+.action-links { display: flex; gap: 12px; white-space: nowrap; }
+.action-links a { color: var(--accent); font-size: 12px; font-weight: 600; text-decoration: none; }
+.action-links a.delete-link { color: #d34d61; }
+.stat-card { height: 100%; padding: 21px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.stat-label { color: var(--muted); font-size: 12px; font-weight: 600; }
+.stat-value { margin: 11px 0 5px; font-size: 29px; font-weight: 750; letter-spacing: -1px; }
+.stat-hint { color: #9aa3b1; font-size: 11px; }
+.welcome-panel { overflow: hidden; position: relative; padding: 29px; border-radius: 13px; background: linear-gradient(115deg, #242c49, #5147c8); color: #fff; }
+.welcome-panel::after { position: absolute; top: -72px; right: 45px; width: 225px; height: 225px; border: 1px solid rgb(255 255 255 / 12%); border-radius: 50%; box-shadow: 0 0 0 25px rgb(255 255 255 / 4%), 0 0 0 55px rgb(255 255 255 / 3%); content: ""; }
+.welcome-panel h2 { position: relative; z-index: 1; margin: 0 0 8px; font-size: 22px; font-weight: 700; }
+.welcome-panel p { position: relative; z-index: 1; max-width: 560px; margin: 0; color: #d1d1ec; font-size: 13px; line-height: 1.7; }
+.form-label { color: #465166; font-size: 12px; font-weight: 650; }
+.form-control, .form-select { min-height: 42px; border-color: #dfe3eb; border-radius: 7px; font-size: 13px; }
+textarea.form-control { min-height: 100px; }
+.form-text { color: #8b95a5; font-size: 11px; }
+.form-section-title { margin: 7px 0 15px; color: #707b8e; font-size: 11px; font-weight: 750; letter-spacing: .7px; text-transform: uppercase; }
+.empty-state { padding: 38px 15px; color: #8993a4; text-align: center; font-size: 13px; }
+.footer { padding: 17px 38px; border-top: 1px solid var(--line); background: #fff; color: #929bad; font-size: 11px; }
+.footer span { padding: 0 4px; color: #c1c6d0; }
+
+@media (max-width: 800px) {
+    .sidebar { width: 205px; flex-basis: 205px; }
+    .topbar { padding: 0 22px; }
+    .page-content { padding: 27px 22px 35px; }
+    .footer { padding: 17px 22px; }
+}
+@media (max-width: 600px) {
+    .app-shell { display: block; }
+    .sidebar { display: flex; width: 100%; align-items: center; gap: 5px; padding: 12px; }
+    .brand { margin: 0 auto 0 0; font-size: 16px; }
+    .brand-mark { width: 30px; height: 30px; }
+    .sidebar-label, .sidebar-note { display: none; }
+    .sidebar .nav-link { gap: 5px; margin: 0; padding: 9px 8px; font-size: 12px; }
+    .nav-icon { display: none; }
+    .topbar { min-height: 54px; }
+    .topbar-caption { font-size: 9px; }
+    .page-heading { align-items: flex-start; }
+    h1 { font-size: 23px; }
+    .page-heading .btn { padding: 8px 10px; font-size: 12px; }
+    .card-panel-body { padding: 16px; }
+}
