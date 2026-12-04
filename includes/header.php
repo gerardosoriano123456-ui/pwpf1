@@ -9,9 +9,17 @@ $activePage = $activePage ?? '';
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Panel de administración de inventario BookManager">
+    <meta name="color-scheme" content="light dark">
     <title><?= e($pageTitle ?? 'BookManager') ?> | BookManager</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="<?= e($basePath) ?>assets/css/styles.css" rel="stylesheet">
+    <script>
+        (() => {
+            const savedTheme = localStorage.getItem('bookmanager-theme');
+            const theme = savedTheme === 'dark' ? 'dark' : 'light';
+            document.documentElement.dataset.theme = theme;
+        })();
+    </script>
 </head>
 <body>
 <div class="app-shell">
@@ -32,7 +40,13 @@ $activePage = $activePage ?? '';
     <main class="main-content">
         <header class="topbar">
             <span class="topbar-caption">SISTEMA DE GESTIÓN DE LIBRERÍA</span>
-            <span class="topbar-user"><span class="user-dot"></span> Administrador</span>
+            <div class="topbar-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar a modo oscuro" aria-pressed="false">
+                    <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+                    <span class="theme-toggle-label">Modo oscuro</span>
+                </button>
+                <span class="topbar-user"><span class="user-dot"></span> Administrador</span>
+            </div>
         </header>
         <div class="page-content">
             <div class="page-heading">

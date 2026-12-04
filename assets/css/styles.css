@@ -7,6 +7,98 @@
     --canvas: #f6f7fb;
 }
 
+:root[data-theme="dark"] {
+    --ink: #f4f4f4;
+    --muted: #b8b8b8;
+    --line: #303030;
+    --accent: #ffffff;
+    --sidebar: #080808;
+    --canvas: #111111;
+    color-scheme: dark;
+}
+
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .card-panel,
+:root[data-theme="dark"] .stat-card,
+:root[data-theme="dark"] .footer,
+:root[data-theme="dark"] .form-control,
+:root[data-theme="dark"] .form-select {
+    background: #111111;
+}
+
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .card-panel,
+:root[data-theme="dark"] .stat-card,
+:root[data-theme="dark"] .footer,
+:root[data-theme="dark"] .form-control,
+:root[data-theme="dark"] .form-select,
+:root[data-theme="dark"] .table,
+:root[data-theme="dark"] .table-title,
+:root[data-theme="dark"] .topbar-user,
+:root[data-theme="dark"] .form-label {
+    color: #f4f4f4;
+}
+
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .card-panel,
+:root[data-theme="dark"] .stat-card,
+:root[data-theme="dark"] .footer,
+:root[data-theme="dark"] .card-panel-header,
+:root[data-theme="dark"] .form-control,
+:root[data-theme="dark"] .form-select {
+    border-color: #303030;
+}
+
+:root[data-theme="dark"] .sidebar {
+    background: #080808;
+    border-right: 1px solid #303030;
+}
+:root[data-theme="dark"] .brand-mark,
+:root[data-theme="dark"] .btn-primary {
+    border-color: #f4f4f4;
+    background: #f4f4f4;
+    color: #111111;
+}
+:root[data-theme="dark"] .btn-primary:hover,
+:root[data-theme="dark"] .sidebar .nav-link:hover,
+:root[data-theme="dark"] .sidebar .nav-link.active {
+    border-color: #ffffff;
+    background: #303030;
+    color: #ffffff;
+}
+:root[data-theme="dark"] .welcome-panel {
+    border: 1px solid #303030;
+    background: linear-gradient(115deg, #080808, #292929);
+}
+:root[data-theme="dark"] .welcome-panel p,
+:root[data-theme="dark"] .eyebrow,
+:root[data-theme="dark"] .topbar-caption,
+:root[data-theme="dark"] .stat-hint,
+:root[data-theme="dark"] .form-text,
+:root[data-theme="dark"] .empty-state,
+:root[data-theme="dark"] .footer,
+:root[data-theme="dark"] .table tbody td {
+    color: #b8b8b8;
+}
+:root[data-theme="dark"] .table thead th {
+    background: #1b1b1b;
+    color: #c7c7c7;
+    border-color: #303030;
+}
+:root[data-theme="dark"] .table tbody td {
+    border-color: #303030;
+}
+:root[data-theme="dark"] .badge-soft {
+    background: #303030;
+    color: #ffffff;
+}
+:root[data-theme="dark"] .action-links a { color: #ffffff; }
+:root[data-theme="dark"] .action-links a.delete-link { color: #d2d2d2; }
+:root[data-theme="dark"] .alert { border-color: #303030; }
+:root[data-theme="dark"] .theme-toggle { background: #111111; }
+
 body {
     margin: 0;
     background: var(--canvas);
@@ -68,6 +160,23 @@ body {
     background: #fff;
 }
 .topbar-caption { color: #8993a4; font-size: 10px; font-weight: 700; letter-spacing: 1.1px; }
+.topbar-actions { display: flex; align-items: center; gap: 16px; }
+.theme-toggle {
+    display: inline-flex;
+    min-height: 36px;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--canvas);
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 650;
+}
+.theme-toggle:hover { border-color: var(--ink); }
+.theme-toggle-icon { display: grid; width: 18px; height: 18px; place-items: center; border: 1px solid currentColor; border-radius: 50%; font-size: 13px; }
 .topbar-user { display: flex; align-items: center; gap: 9px; color: #596477; font-size: 13px; }
 .user-dot { width: 9px; height: 9px; border-radius: 50%; background: #49bd93; }
 .page-content { width: 100%; max-width: 1440px; flex: 1; margin: 0 auto; padding: 35px 38px 48px; }
@@ -122,6 +231,10 @@ textarea.form-control { min-height: 100px; }
     .nav-icon { display: none; }
     .topbar { min-height: 54px; }
     .topbar-caption { font-size: 9px; }
+    .topbar-actions { gap: 8px; }
+    .theme-toggle { min-height: 32px; padding: 5px 8px; }
+    .theme-toggle-label { display: none; }
+    .topbar-user { font-size: 11px; }
     .page-heading { align-items: flex-start; }
     h1 { font-size: 23px; }
     .page-heading .btn { padding: 8px 10px; font-size: 12px; }
